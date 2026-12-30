@@ -47,3 +47,7 @@ Illustrative flat curve and parameters — no calibration to swaption volatiliti
 
 ## Citation
 See `CITATION.cff`.
+
+## License
+
+Code: MIT — see `LICENSE`.
